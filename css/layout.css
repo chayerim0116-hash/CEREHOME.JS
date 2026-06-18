@@ -1,0 +1,806 @@
+@charset "utf-8";
+
+/* 웹폰트 연결 */
+/* 눈누 - 프레텐다드 연결 */
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Thin.woff2') format('woff2');
+    font-weight: 100;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-ExtraLight.woff2') format('woff2');
+    font-weight: 200;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-SemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-ExtraBold.woff2') format('woff2');
+    font-weight: 800;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Black.woff2') format('woff2');
+    font-weight: 900;
+    font-display: swap;
+}
+
+*{margin: 0; padding: 0;}
+
+body{
+    background-color: #fff;
+    font-size: 14px;
+    color: #333;
+    line-height: 100%;
+    font-weight: normal;
+    padding: 0;
+    margin: 0;
+    letter-spacing: 0;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+    letter-spacing: -0;
+}
+
+div,p,ul,li,span,h1,h2,h3,h4,h5,h6{
+    padding: 0;
+    margin: 0;
+}
+
+ul,ol,li{list-style: none;}
+
+p{border: 0;}
+
+img{
+    border: 0;
+    vertical-align: middle;
+    outline: none;
+}
+
+a,a:active,a:visited,a:link,a:hover{
+    text-decoration: none;
+    color: #333;
+}
+
+h1,h2,h3,h4,h5,h6,p,span,a,div,li{
+    font-family: 'Pretendard';
+}
+
+.clearfix::after{
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* 헤더 */
+/* 헤더 높이 55px */
+/* 색상 #f4f1e6 */
+
+header{
+    height: 55px;
+    background-color: #f4f1e6;
+    overflow: hidden;
+}
+
+/* 박스 가로 길이 -> 로고 이미지와 동일하게 */
+/* 왼쪽 여백 30px */
+/* 왼쪽정렬 및 위아래 여백 맞추기 */
+.logo{
+    width: 130px;
+    margin-left: 30px;
+    float: left;
+    line-height: 55px;
+}
+
+/* 가로 길이 25% */
+/* 오른쪽 정렬 */
+/* 오른쪽 여백 30px */
+nav{
+    width: 25%;
+    margin-right: 30px;
+    float: right;
+}
+
+nav li{
+    margin-left: 54px;
+    float: left;
+    line-height: 55px;
+}
+
+nav li:nth-child(1){margin-left: 0;}
+
+nav li h2{
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    color: #222222;
+}
+
+/* 메인광고 */
+
+.main_ad{
+    width: 100%;
+    /* 자식요소 absolute움직이니까 기준이될 부모에게 position */
+    position: relative;
+}
+
+.banner{
+    height: 750px;
+    background-image: url("../img/banner/banner.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.bn_text{
+    /* 이미지 위로 올리기 */
+    /* 움직여서 베너의 세로기준 정가운데 배치 */
+    width: 700px;
+    height: auto;
+    margin-left: -350px;
+    position: absolute;
+    top: 335px;
+    left: 50%;
+    /* 글자 가운데정렬 */
+    text-align: center;
+    /* 줄간격 1.7 */
+    line-height: 1.7;
+    /* 글자색 흰색 */
+    color: #ffffff;
+}
+
+.main_title{
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -1.5px;
+    color: #ffffff;
+}
+
+.main_sub{
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 1.8;
+    letter-spacing: 0.3px;
+    color: rgba(255,255,255,0.92);
+    margin-top: 18px;
+}
+
+/* main 헤더와 같은 색상 */
+main{
+    background-color: #f4f1e6;
+}
+
+/* section 1440px 가운데 정렬 */
+section{
+    width: 1440px;
+    margin: 0 auto;
+}
+
+/* 
+con_title 글자 스타일 지정
+줄간격으로 위아래 여백 지정
+ */
+
+.con_title{
+    text-align: center;
+    line-height: 200px;
+}
+
+.con_title h3{
+    font-size: 34px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #222222;
+}
+
+/* 3*2 li 사이즈 계산 */
+/* 여백은 모두 18px */
+.product li{
+    width: 468px;
+    height: 468px;
+    margin-left: 18px;
+    margin-top: 18px;
+    float: left;
+}
+
+.product li:nth-child(3n+1){margin-left: 0;}
+
+.product li:nth-child(-n+3){margin-top: 0;}
+
+/* span태그를 li에 겹쳐 같은 사이즈로 변경 */
+/* position:absolute를 가지면 인라인 요소인 span은 사이즈 조절이 가능해짐 */
+.absolute{
+    width: 468px;
+    height: 468px;
+    position: absolute;
+    background-size: cover;
+}
+
+/* 콘텐츠 각각의 선택자 불러서 product 1~6까지 연결 */
+.product li:nth-child(1) .hover{
+    background-image: url("../img/product/product1.jpeg");
+}
+.product li:nth-child(2) .hover{
+    background-image: url("../img/product/product2.jpeg");
+}
+.product li:nth-child(3) .hover{
+    background-image: url("../img/product/product3.jpeg");
+}
+.product li:nth-child(4) .hover{
+    background-image: url("../img/product/product4.jpeg");
+}
+.product li:nth-child(5) .hover{
+    background-image: url("../img/product/product5.jpeg");
+}
+.product li:nth-child(6) .hover{
+    background-image: url("../img/product/product6.jpeg");
+}
+
+/* 선택자:hover -> 선택자 위에 마우스를 올렸을 때 스타일 변경  */
+.product li:nth-child(1) .hover:hover{
+    background-image: url("../img/product/product1-1.jpeg");
+}
+.product li:nth-child(2) .hover:hover{
+    background-image: url("../img/product/product2-1.jpeg");
+}
+.product li:nth-child(3) .hover:hover{
+    background-image: url("../img/product/product3-1.jpeg");
+}
+.product li:nth-child(4) .hover:hover{
+    background-image: url("../img/product/product4-1.jpeg");
+}
+.product li:nth-child(5) .hover:hover{
+    background-image: url("../img/product/product5-1.jpeg");
+}
+.product li:nth-child(6) .hover:hover{
+    background-image: url("../img/product/product6-1.jpeg");
+}
+
+.info{margin-top: 200px;}
+/* info li 여백없이 2분의 1만큼 넣기 */
+/* 세로 길이 동일하게 */
+.info li{
+    width: 720px;
+    height: 720px;
+    float: left;
+}
+
+/* info_img와 indo_text의 사이즈는 li와 동일하게 */
+.info_img,.info_text{
+    width: 720px;
+    height: 720px;
+    position: absolute;
+}
+
+/* info_img 배경이미지로 연결 */
+.info li:nth-child(1) .info_img{
+    background: url("../img/information/instagram.jpeg") no-repeat center / cover;
+}
+.info li:nth-child(2) .info_img{
+    background: url("../img/information/blog.jpeg") no-repeat center / cover;
+}
+/* info_text 글자 정가운데 배치하기 (position아님) */
+/* 글자속성은 상속되므로 부모인 info_text에게 줘도 된다 */
+.info_text p{
+    text-align: center;
+    line-height: 720px;
+    font-size: 18px;
+    font-weight: 400;
+    color: #fff;
+}
+
+/* "호버했을 때" 각각 요소의 배경 색상이 투명도를 가지도록 어둡게 */
+.info li:nth-child(1) .insta:hover{
+    background-color: rgba(0,0,0,0.5);
+}
+
+.info li:nth-child(2) .blog:hover{
+    background-color: rgba(0,0,0,0.5);
+}
+
+/* newitem 사이즈 계산하기 */
+/* 여백 20px */
+/* 이미지를 사이즈 맞게 조절 */
+/* 글자 크기 및 스타일 지정 */
+.newitem{
+    padding-bottom: 160px;
+}
+
+.newitem li{
+    width: 345px;
+    margin-left: 20px;
+    float: left;
+}
+
+.newitem li:first-child{margin-left: 0;}
+
+.newitem li img{width: 100%;}
+
+.newitem li h4{
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.4;
+    margin-top: 15px;
+}
+
+.newitem li span{
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.7;
+}
+
+footer{
+    background-color: #e6e6e6;
+    padding: 50px 0;
+}
+
+.foot_wrap{
+    width: 1440px;
+    margin: 0 auto;
+}
+
+.foot_info{
+    width: 450px;
+    float: left;
+}
+
+.foot_info ul{margin-bottom: 30px;}
+
+.foot_info li{
+    float: left;
+    margin-left: 20px;
+}
+
+.foot_info li:first-child{margin-left: 0;}
+
+.foot_info li h5,.cs h5{
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.foot_info p,.cs p{
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 25px;
+    color: #969696;
+}
+
+.cs{
+    width: 280px;
+    float: right;
+}
+
+.cs h5{margin-bottom: 15px;}
+
+.cs span{
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.cs p{margin-top: 18px;}
+
+
+/* ===================================================
+   INTERACTIONS
+   =================================================== */
+
+/* ----- Header Scroll Effect ----- */
+header {
+    transition: background-color 0.35s ease, box-shadow 0.35s ease, border-bottom 0.35s ease;
+}
+
+header.scrolled {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e6e0d4;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.05);
+}
+
+/* ----- Nav Hover ----- */
+nav li a {
+    transition: opacity 0.25s ease;
+}
+
+nav li a:hover {
+    color: #000000;
+    opacity: 0.55;
+}
+
+/* ----- Nav Runaway Hover Level 2 (JS 이벤트 연습) — 인라인 스타일로 제어 ----- */
+nav li {
+    transition: transform 0.35s ease;
+}
+
+/* ----- Banner 전체 Entrance Animation ----- */
+
+/* 이미지 zoom 클리핑 */
+.main_ad {
+    overflow: hidden;
+}
+
+/* 어두운 overlay — 흰색 텍스트 가독성용 */
+.main_ad::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.18);
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* bn_text를 overlay 위로 */
+.bn_text {
+    z-index: 2;
+}
+
+/* 배너 이미지: 살짝 확대된 상태에서 원래 크기로 안정 */
+.banner {
+    transform: scale(1.08);
+    transform-origin: center center;
+    transition: transform 2.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.main_ad.loaded .banner {
+    transform: scale(1);
+}
+
+/* 제목 순차 등장 */
+.main_title {
+    opacity: 0;
+    transform: translateY(26px);
+    transition: opacity 0.9s ease 0.35s, transform 0.9s ease 0.35s;
+}
+
+.main_ad.loaded .main_title {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* 부제목 순차 등장 */
+.main_sub {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity 0.9s ease 0.65s, transform 0.9s ease 0.65s;
+}
+
+.main_ad.loaded .main_sub {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* 장식 라인 제거 */
+.bn_text::after {
+    content: none;
+}
+
+/* ----- SIGNATURE PRODUCT: 카드 구조 ----- */
+.product li {
+    position: relative;
+    overflow: hidden;
+}
+
+/* ----- SIGNATURE PRODUCT: 이미지 Hover Zoom ----- */
+.product li .hover {
+    transition: transform 0.6s ease;
+    background-size: cover;
+}
+
+.product li:hover .hover {
+    transform: scale(1.04);
+}
+
+/* ----- SIGNATURE PRODUCT: Hover Overlay ----- */
+.product li::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.38);
+    opacity: 0;
+    transition: opacity 0.35s ease;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.product li:hover::after {
+    opacity: 1;
+}
+
+/* ----- SIGNATURE PRODUCT: 상품 정보 레이어 ----- */
+.product_info {
+    position: absolute;
+    left: 50%;
+    bottom: 42px;
+    transform: translateX(-50%) translateY(12px);
+    text-align: center;
+    z-index: 3;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.35s ease, transform 0.35s ease, visibility 0.35s ease;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.product li:hover .product_info {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
+}
+
+.product_info strong {
+    display: block;
+    font-family: 'Pretendard', sans-serif;
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.4;
+    letter-spacing: -0.3px;
+    color: #ffffff;
+    margin-bottom: 10px;
+    text-decoration: none;
+}
+
+.product_info em {
+    display: block;
+    font-family: 'Pretendard', sans-serif;
+    font-size: 17px;
+    font-weight: 300;
+    font-style: normal;
+    line-height: 1.4;
+    letter-spacing: 0;
+    color: rgba(255,255,255,0.88);
+    text-decoration: none;
+}
+
+.product a,
+.product a:hover,
+.product_info,
+.product_info strong,
+.product_info em {
+    text-decoration: none;
+}
+
+/* ----- SHOP THE NEW: 이미지 Hover Zoom ----- */
+.newitem .img-wrap {
+    overflow: hidden;
+}
+
+.newitem .img-wrap img {
+    display: block;
+    width: 100%;
+    transition: transform 0.55s ease, filter 0.55s ease;
+}
+
+.newitem li:hover .img-wrap img {
+    transform: none;
+    filter: none;
+}
+
+/* ----- SHOP THE NEW: 상품명 / 가격 스타일 ----- */
+.newitem li h4 {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    margin-top: 15px;
+    color: #222222;
+    letter-spacing: -0.2px;
+}
+
+.newitem li > span {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.7;
+    color: #333333;
+    letter-spacing: 0;
+}
+
+.newitem a,
+.newitem a:hover,
+.newitem h4,
+.newitem li > span {
+    text-decoration: none;
+}
+
+/* ----- Info 영역: 텍스트 Hover 상승 ----- */
+.info_text p {
+    transition: transform 0.35s ease, opacity 0.35s ease;
+    opacity: 0.9;
+}
+
+.info li:hover .info_text p {
+    transform: translateY(-8px);
+    opacity: 1;
+}
+
+/* ----- Info 영역: 원형 Hover 효과 ----- */
+.info li {
+    position: relative;
+    overflow: hidden;
+}
+
+.info_img,
+.info_text {
+    border-radius: 0;
+    transition: border-radius 0.65s ease, transform 0.65s ease, opacity 0.35s ease;
+}
+
+.info li:hover .info_img,
+.info li:hover .info_text {
+    border-radius: 50%;
+    transform: scale(0.94);
+}
+
+/* ----- Scroll Fade-Up ----- */
+.fade-up {
+    opacity: 0;
+    transform: translateY(32px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-up.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ----- SHOP THE NEW: Bounce Scale Animation (CSS Animation 연습) ----- */
+@keyframes productBounce {
+    0%   { transform: scale(1); }
+    50%  { transform: scale(2); }
+    100% { transform: scale(1); }
+}
+
+@keyframes buyBadgePop {
+    0% {
+        transform: translate(-50%, -50%) scale(0.6);
+        opacity: 0;
+    }
+    35% {
+        opacity: 1;
+    }
+    50% {
+        transform: translate(-50%, -50%) scale(1.25);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(-50%, -50%) scale(0.8);
+        opacity: 0;
+    }
+}
+
+.newitem li {
+    position: relative;
+    z-index: 1;
+    transform-origin: center center;
+}
+
+.newitem li:hover {
+    animation: productBounce 0.9s ease 1;
+    z-index: 999;
+}
+
+/* ----- BUY 원형 버튼 ----- */
+.buy-badge {
+    position: absolute;
+    top: 38%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.8);
+    width: 86px;
+    height: 86px;
+    border-radius: 50%;
+    background: rgba(244, 241, 230, 0.92);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    color: #222222;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Pretendard', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.newitem li:hover .buy-badge {
+    opacity: 1;
+    animation: buyBadgePop 0.9s ease 1;
+}
+
+/* ----- SIGNATURE PRODUCT 1~3번: Explosion Animation (CSS Animation 연습) ----- */
+.explosion-piece {
+    position: absolute;
+    width: 33.3333%;
+    height: 50%;
+    background-size: 300% 200%;
+    background-repeat: no-repeat;
+    z-index: 5;
+    pointer-events: none;
+}
+
+@keyframes explodePiece1 {
+    0%   { transform: translate(0, 0)      rotate(0deg)   scale(1); }
+    45%  { transform: translate(-70px, -70px) rotate(-12deg) scale(1.05); }
+    100% { transform: translate(0, 0)      rotate(0deg)   scale(1); }
+}
+@keyframes explodePiece2 {
+    0%   { transform: translate(0, 0)   rotate(0deg)  scale(1); }
+    45%  { transform: translate(0, -90px) rotate(8deg)  scale(1.05); }
+    100% { transform: translate(0, 0)   rotate(0deg)  scale(1); }
+}
+@keyframes explodePiece3 {
+    0%   { transform: translate(0, 0)       rotate(0deg)  scale(1); }
+    45%  { transform: translate(70px, -70px) rotate(12deg) scale(1.05); }
+    100% { transform: translate(0, 0)       rotate(0deg)  scale(1); }
+}
+@keyframes explodePiece4 {
+    0%   { transform: translate(0, 0)       rotate(0deg)  scale(1); }
+    45%  { transform: translate(-70px, 70px) rotate(10deg) scale(1.05); }
+    100% { transform: translate(0, 0)       rotate(0deg)  scale(1); }
+}
+@keyframes explodePiece5 {
+    0%   { transform: translate(0, 0)   rotate(0deg)   scale(1); }
+    45%  { transform: translate(0, 90px)  rotate(-8deg)  scale(1.05); }
+    100% { transform: translate(0, 0)   rotate(0deg)   scale(1); }
+}
+@keyframes explodePiece6 {
+    0%   { transform: translate(0, 0)      rotate(0deg)   scale(1); }
+    45%  { transform: translate(70px, 70px)  rotate(-12deg) scale(1.05); }
+    100% { transform: translate(0, 0)      rotate(0deg)   scale(1); }
+}
+
+/* ----- SIGNATURE PRODUCT 4~6번: Jelly Animation (CSS Animation 연습) ----- */
+@keyframes jellyEffect {
+    0%   { transform: scale(1, 1);       filter: brightness(1); }
+    20%  { transform: scale(1.15, 0.85); filter: brightness(1); }
+    40%  { transform: scale(0.9, 1.1);   filter: brightness(1.08); }
+    60%  { transform: scale(1.08, 0.92); filter: brightness(1.12); }
+    80%  { transform: scale(0.96, 1.04); filter: brightness(1); }
+    100% { transform: scale(1, 1);       filter: brightness(1); }
+}
+
+.product li:nth-child(n+4):hover {
+    animation: jellyEffect 0.9s ease 1;
+}
+
